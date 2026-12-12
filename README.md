@@ -1,5 +1,5 @@
-# DO400 — mappe e schemi animati
+# DO400 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **DO400**.
+Corso **DO400** (Red Hat DevOps Pipelines con Jenkins, Git e TDD): una mappa interattiva (7 capitoli, 25 scene) e 25 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/do400-slide/
